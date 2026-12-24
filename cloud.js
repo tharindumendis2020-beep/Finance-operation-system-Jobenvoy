@@ -1,7 +1,7 @@
 // Syncs the app's saved data with Supabase. Loaded after app.js.
 (()=>{
 const SUPABASE_URL='https://wbkftfdwbkakewyopfto.supabase.co';
-const SUPABASE_KEY='PASTE_PUBLISHABLE_KEY'; // never the secret or service_role key
+const SUPABASE_KEY='sb_publishable_8H-rU-VQdKSvqNiGSmvBdw_YR2slpsl'; // never the secret or service_role key
 const DATA='jefin-ops-v1',META='jefin-sync';
 if(SUPABASE_URL.startsWith('PASTE')||!window.supabase)return;
 const db=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
